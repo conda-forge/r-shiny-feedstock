@@ -3,7 +3,7 @@
 
 package:
   name: r-shiny
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4a6945ed450effdb90b44ca0439e241f13488af59508be1c2fdab3f4de9dad11
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
